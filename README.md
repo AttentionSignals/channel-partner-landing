@@ -1,10 +1,10 @@
-# MediaJel for Channel Partners
+# Attention Signals for Channel Partners
 
-![MediaJel Engineering white-label programmatic advertising for regulated businesses](assets/social-preview.png)
+![Attention Signals white-label programmatic advertising for regulated businesses](assets/social-preview.png)
 
-A landing page for channel partners serving regulated businesses with a white-label platform, compliance-aware managed display through MediaJel’s DSP, and included view-through attribution. The page also clarifies the customer-facing capabilities that distinguish channel partners from referral partners and routes agencies interested in referrals to MediaJel.com.
+A landing page for channel partners serving regulated businesses with a white-label platform, compliance-aware managed display through the Attention Signals DSP, and included view-through attribution. The page also clarifies the customer-facing capabilities that distinguish channel partners from referral partners and routes agencies interested in referrals to Attention Signals.
 
-**[Visit the live site](https://mediajel.github.io/channel-partner-landing/)**
+**[Visit the live site](https://attentionsignals.github.io/channel-partner-landing/)**
 
 ## Preview
 
@@ -17,12 +17,12 @@ open index.html
 ## Files
 
 - `index.html` — page content and responsive styles
-- `assets/` — official MediaJel SVG branding
+- `assets/` — official Attention Signals SVG branding and partner artwork
 - `.github/workflows/pages.yml` — GitHub Pages deployment
 
 ## Sales CTA
 
-The three partner-call buttons currently open a prefilled email to `hello@mediajel.com` with the subject `Managed display partner call`. Replace their `mailto:` links with the preferred scheduling URL when it is available.
+The three partner-call buttons open a prefilled email to `morgan@attentionsignals.io` with the subject `Managed display partner call`. Replace their `mailto:` links with the preferred scheduling URL when it is available.
 
 ## Static hosting
 

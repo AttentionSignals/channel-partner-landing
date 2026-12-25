@@ -37,7 +37,7 @@ def chart_icon(x, y, color):
 
 def save(name, width, height, body, defs=""):
     source = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
-    <title id="title">{escape(name.replace("-", " "))}</title><desc id="desc">Concept artwork for the MediaJel channel partner landing page.</desc>
+    <title id="title">{escape(name.replace("-", " "))}</title><desc id="desc">Concept artwork for the Attention Signals channel partner landing page.</desc>
     <defs>{defs}</defs>{body}</svg>'''
     (ROOT / f"{name}.svg").write_text(source)
 
@@ -70,7 +70,7 @@ def node(x, y, w, title, subtitle, accent="#67e8f9", icon=""):
 
 def set_one_hero():
     body = ['<rect width="1200" height="900" fill="#080f1d"/>', grid(1200, 900), '<ellipse cx="650" cy="420" rx="500" ry="400" fill="url(#halo)"/>']
-    body += [pill(56, 48, 169, "01 / SIGNAL ENGINE"), txt(1144, 69, "MEDIAJEL ENGINEERING", 11, "#64748b", 650, "end", 1.4)]
+    body += [pill(56, 48, 169, "01 / SIGNAL ENGINE"), txt(1144, 69, "ATTENTION SIGNALS", 11, "#64748b", 650, "end", 1.4)]
     body += ['''<path d="M294 260C390 260 378 399 481 399M294 450h187M294 640c96 0 84-158 187-158" fill="none" stroke="#334155" stroke-width="2"/>
     <path d="M294 450h187" fill="none" stroke="#67e8f9" stroke-width="2.5"/>
     <path d="M719 342c104 0 76-123 189-123M719 450h189M719 558c104 0 76 123 189 123" fill="none" stroke="#334155" stroke-width="2"/>
@@ -86,7 +86,7 @@ def set_one_hero():
     <circle cx="600" cy="425" r="61" fill="#0e2035" stroke="#67e8f9" stroke-opacity=".15"/>
     <path d="m578 433 18-34 9 22 25-11-18 34-10-22Z" fill="url(#cyan)"/>
     <circle cx="683" cy="339" r="7" fill="#a78bfa" filter="url(#glow)"/><circle cx="496" cy="516" r="5" fill="#67e8f9" filter="url(#glow)"/>''']
-    body += [txt(600, 559, "MEDIAJEL", 16, "#f8fafc", 750, "middle", 2.2), txt(600, 582, "MANAGED MEDIA", 10, "#67e8f9", 700, "middle", 1.5), txt(600, 640, "Plan  ·  Activate  ·  Optimize", 11, "#71809e", 500, "middle")]
+    body += [txt(600, 559, "ATTENTION SIGNALS", 16, "#f8fafc", 750, "middle", 2.2), txt(600, 582, "MANAGED MEDIA", 10, "#67e8f9", 700, "middle", 1.5), txt(600, 640, "Plan  ·  Activate  ·  Optimize", 11, "#71809e", 500, "middle")]
     body += [node(908, 177, 240, "DSP + supply", "Media and spend managed", "#a78bfa", "D"), node(908, 408, 240, "Compliance", "Operational guardrails", "#86efac", "✓"), node(908, 639, 240, "Attribution", "Every campaign measured", "#67e8f9", "A")]
     body += ['<path d="M330 818h160M710 818h160" stroke="#334155"/>', txt(600, 823, "ONE OPERATING LAYER", 11, "#a3b1c8", 700, "middle", 2)]
     save("01-signal-engine-hero", 1200, 900, "".join(body), COMMON)
@@ -199,10 +199,10 @@ def person(x, y, color, scale=1):
 
 
 def set_three_hero():
-    body = ['<rect width="1200" height="900" fill="#f5f3ff"/>', '<circle cx="1080" cy="120" r="260" fill="#cffafe" opacity=".55" filter="url(#soft)"/><circle cx="140" cy="790" r="240" fill="#fed7aa" opacity=".42" filter="url(#soft)"/>', pill(56, 48, 192, "03 / SHARED MOMENTUM", "#6d28d9", "#ede9fe"), txt(1144, 69, "YOUR AGENCY + MEDIAJEL", 11, "#7c6f9c", 700, "end", 1.4)]
+    body = ['<rect width="1200" height="900" fill="#f5f3ff"/>', '<circle cx="1080" cy="120" r="260" fill="#cffafe" opacity=".55" filter="url(#soft)"/><circle cx="140" cy="790" r="240" fill="#fed7aa" opacity=".42" filter="url(#soft)"/>', pill(56, 48, 192, "03 / SHARED MOMENTUM", "#6d28d9", "#ede9fe"), txt(1144, 69, "YOUR AGENCY + ATTENTION SIGNALS", 11, "#7c6f9c", 700, "end", 1.4)]
     body += ['''<path d="M122 561C292 561 298 357 473 357h240c177 0 189-155 356-155" fill="none" stroke="#ded8f1" stroke-width="92" stroke-linecap="round"/>
     <path d="M122 561C292 561 298 357 473 357h240c177 0 189-155 356-155" fill="none" stroke="url(#rise)" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 13"/>''', orb(179, 515, 71, "coral3"), orb(1006, 187, 71, "blue3")]
-    body += [txt(179, 626, "YOUR AGENCY", 12, "#7c2d12", 750, "middle", 1.4), txt(1006, 299, "MEDIAJEL", 12, "#155e75", 750, "middle", 1.4)]
+    body += [txt(179, 626, "YOUR AGENCY", 12, "#7c2d12", 750, "middle", 1.4), txt(1006, 299, "ATTENTION SIGNALS", 12, "#155e75", 750, "middle", 1.4)]
     body += ['''<g filter="url(#shadow)"><rect x="288" y="246" width="624" height="434" rx="32" fill="url(#glass)" stroke="#fff" stroke-width="2"/>
     <rect x="316" y="274" width="568" height="48" rx="14" fill="#fff" fill-opacity=".75"/></g>
     <circle cx="342" cy="298" r="6" fill="#fb923c"/><circle cx="362" cy="298" r="6" fill="#a78bfa"/><circle cx="382" cy="298" r="6" fill="#22d3ee"/>''', pill(716, 283, 145, "YOUR BRAND", "#6d28d9", "#f3efff")]
@@ -250,12 +250,12 @@ def production_art():
             source = source.replace(removal, "")
         if target_name == "partner-attribution":
             source = source.replace(pill(40, 34, 177, "ATTRIBUTION / 01"), pill(40, 34, 229, "VIEW-THROUGH ATTRIBUTION"))
-            palette = {"#080f1d": "#090e1a", "#67e8f9": "#00baff", "#38bdf8": "#2a4eef", "#a78bfa": "#7240e9", "#c4b5fd": "#b7a4ff", "#86efac": "#ffbf06", "#10251f": "#2c2510"}
+            palette = {"#080f1d": "#090e1a", "#67e8f9": "#00baff", "#38bdf8": "#2a4eef", "#a78bfa": "#7240e9", "#c4b5fd": "#b7a4ff", "#86efac": "#ff4d9d", "#10251f": "#351126"}
         else:
-            palette = {"#0b1819": "#090e1a", "#9bc4b5": "#7186c8", "#5eead4": "#00baff", "#99f6e4": "#2a4eef", "#bef264": "#7240e9", "#d9f99d": "#7240e9", "#071112": "#070b18", "#f7fee7": "#e6f7ff", "#102524": "#141b34", "#162c2c": "#151d33", "#142a29": "#141d32", "#8ba69c": "#7280ad", "#d3ded8": "#dbe4f6", "#8aa399": "#7e8eae", "#89a99c": "#8291b2", "#ecf5ef": "#eef4ff", "#b8d8ca": "#a9b8d8", "#19302a": "#231b4a", "#17302a": "#231b4a", "#1b3733": "#17264a", "#1c342d": "#1d2645", "#c6d9ce": "#c6d1e8", "#e5efe9": "#e8efff", "#e8f1eb": "#e8efff", "#fbbf24": "#ffbf06"}
+            palette = {"#0b1819": "#090e1a", "#9bc4b5": "#7186c8", "#5eead4": "#00baff", "#99f6e4": "#2a4eef", "#bef264": "#7240e9", "#d9f99d": "#7240e9", "#071112": "#070b18", "#f7fee7": "#e6f7ff", "#102524": "#141b34", "#162c2c": "#151d33", "#142a29": "#141d32", "#8ba69c": "#7280ad", "#d3ded8": "#dbe4f6", "#8aa399": "#7e8eae", "#89a99c": "#8291b2", "#ecf5ef": "#eef4ff", "#b8d8ca": "#a9b8d8", "#19302a": "#231b4a", "#17302a": "#231b4a", "#1b3733": "#17264a", "#1c342d": "#1d2645", "#c6d9ce": "#c6d1e8", "#e5efe9": "#e8efff", "#e8f1eb": "#e8efff", "#fbbf24": "#ff4d9d"}
         for old, new in palette.items():
             source = source.replace(old, new)
-        source = source.replace("Concept artwork for the MediaJel channel partner landing page.", "MediaJel channel partner platform illustration.")
+        source = source.replace("Concept artwork for the Attention Signals channel partner landing page.", "Attention Signals channel partner platform illustration.")
         target = ROOT.parent / f"{target_name}.svg"
         target.write_text(source)
         subprocess.run(["sips", "-s", "format", "png", str(target), "--out", str(target.with_suffix(".png"))], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
@@ -263,8 +263,8 @@ def production_art():
 
 def review_html():
     sets = [
-        ("01", "Signal Engine", "Precise, technical, operational", "A systems-level view of MediaJel as the operating layer behind the agency. Best fit if the page should feel engineered, controlled, and infrastructure-led.", "01-signal-engine", "Cyan + violet on midnight", "Replace the current hero panel with a more visual operating-model story."),
-        ("02", "Clear Path", "Editorial, assured, compliance-led", "A navigational metaphor turns fragmented requirements into a guided route. Best fit if regulatory expertise should become the immediate emotional hook.", "02-clear-path", "Mint + lime on deep forest", "Lead with the complexity MediaJel helps partners move through."),
+        ("01", "Signal Engine", "Precise, technical, operational", "A systems-level view of Attention Signals as the operating layer behind the agency. Best fit if the page should feel engineered, controlled, and infrastructure-led.", "01-signal-engine", "Cyan + violet on midnight", "Replace the current hero panel with a more visual operating-model story."),
+        ("02", "Clear Path", "Editorial, assured, compliance-led", "A navigational metaphor turns fragmented requirements into a guided route. Best fit if regulatory expertise should become the immediate emotional hook.", "02-clear-path", "Mint + lime on deep forest", "Lead with the complexity Attention Signals helps partners move through."),
         ("03", "Shared Momentum", "Warm, dimensional, partnership-led", "A lighter, more expressive agency-growth story. Best fit if the page should feel approachable and collaborative while retaining a premium technology aesthetic.", "03-shared-momentum", "Violet + cyan + coral on soft lavender", "Create contrast against the dark page with a bright, polished hero moment."),
     ]
     sections = []
@@ -272,7 +272,7 @@ def review_html():
         sections.append(f'''<section id="set-{number}"><div class="set-head"><div><span class="number">DIRECTION {number}</span><h2>{title}</h2><p class="strap">{strap}</p></div><span class="palette">{palette}</span></div><p class="desc">{desc}</p><div class="art"><figure class="hero"><img src="{slug}-hero.png" alt="{title} hero concept"><figcaption>Hero / 4:3</figcaption></figure><div class="support"><figure><img src="{slug}-compliance.png" alt="{title} compliance concept"><figcaption>Compliance / supporting section</figcaption></figure><figure><img src="{slug}-attribution.png" alt="{title} attribution concept"><figcaption>Attribution / supporting section</figcaption></figure></div></div><p class="use"><strong>Suggested role:</strong> {use}</p></section>''')
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Channel Partner Graphics — Concept Review</title><style>
     *{{box-sizing:border-box}}body{{margin:0;background:#080d18;color:#f8fafc;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}}main{{width:min(1380px,calc(100% - 48px));margin:auto}}header{{padding:70px 0 42px;border-bottom:1px solid #243047}}.kicker,.number{{color:#67e8f9;font-size:11px;font-weight:750;letter-spacing:1.8px}}h1{{max-width:850px;margin:16px 0;font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-3px}}header p{{max-width:740px;color:#a3b1c8;font-size:17px;line-height:1.7}}nav{{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}}nav a{{padding:11px 15px;border:1px solid #334155;border-radius:9px;color:#cbd5e1;text-decoration:none;font-size:13px}}section{{padding:70px 0;border-bottom:1px solid #243047}}.set-head{{display:flex;align-items:end;justify-content:space-between;gap:30px}}h2{{margin:9px 0 4px;font-size:42px;letter-spacing:-1.5px}}.strap{{margin:0;color:#cbd5e1;font-size:17px}}.palette{{color:#94a3b8;font-size:12px}}.desc{{max-width:820px;color:#94a3b8;line-height:1.7}}.art{{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;margin-top:30px}}.support{{display:grid;gap:20px}}figure{{margin:0}}img{{display:block;width:100%;height:100%;object-fit:cover;border:1px solid #ffffff18;border-radius:16px;box-shadow:0 24px 65px #0005}}figcaption{{margin-top:9px;color:#64748b;font-size:11px;text-transform:uppercase;letter-spacing:1.1px}}.hero img{{aspect-ratio:4/3}}.support img{{aspect-ratio:4/3}}.use{{margin-top:26px;color:#94a3b8;font-size:13px}}.use strong{{color:#cbd5e1}}footer{{padding:35px 0 65px;color:#64748b;font-size:12px}}@media(max-width:850px){{.art{{grid-template-columns:1fr}}.set-head{{align-items:start;flex-direction:column}}.support{{grid-template-columns:1fr 1fr}}}}@media(max-width:550px){{main{{width:calc(100% - 28px)}}.support{{grid-template-columns:1fr}}header{{padding-top:45px}}h1{{letter-spacing:-2px}}}}
-    </style></head><body><main><header><span class="kicker">MEDIAJEL ENGINEERING / CHANNEL PARTNERS</span><h1>Three ways to make the partnership visible.</h1><p>Nine original, editable graphics exploring three art directions. All copy inside the artwork reflects the current offer: MediaJel manages media through our DSP and supply connections, compliance is part of delivery, and view-through attribution is included on every campaign.</p><nav><a href="#set-01">01 — Signal Engine</a><a href="#set-02">02 — Clear Path</a><a href="#set-03">03 — Shared Momentum</a></nav></header>{''.join(sections)}<footer>Concept review · SVG source and PNG exports included for every composition.</footer></main></body></html>'''
+    </style></head><body><main><header><span class="kicker">ATTENTION SIGNALS / CHANNEL PARTNERS</span><h1>Three ways to make the partnership visible.</h1><p>Nine original, editable graphics exploring three art directions. All copy inside the artwork reflects the current offer: Attention Signals manages media through our DSP and supply connections, compliance is part of delivery, and view-through attribution is included on every campaign.</p><nav><a href="#set-01">01 — Signal Engine</a><a href="#set-02">02 — Clear Path</a><a href="#set-03">03 — Shared Momentum</a></nav></header>{''.join(sections)}<footer>Concept review · SVG source and PNG exports included for every composition.</footer></main></body></html>'''
     (ROOT / "review.html").write_text(page)
 
 
@@ -292,7 +292,7 @@ def contact_sheet():
     small_font = ImageFont.truetype(regular, 15)
     draw.text((margin, 45), "CHANNEL PARTNER / GRAPHIC DIRECTIONS", font=label_font, fill="#67e8f9")
     draw.text((margin, 80), "Three visual systems. Nine original graphics.", font=title_font, fill="#f8fafc")
-    draw.text((margin, 157), "Hero, compliance, and attribution concepts for the MediaJel partner landing page.", font=body_font, fill="#94a3b8")
+    draw.text((margin, 157), "Hero, compliance, and attribution concepts for the Attention Signals partner landing page.", font=body_font, fill="#94a3b8")
     names = [("01", "Signal Engine", "Precise / technical / operational", "01-signal-engine"), ("02", "Clear Path", "Editorial / assured / compliance-led", "02-clear-path"), ("03", "Shared Momentum", "Warm / dimensional / partnership-led", "03-shared-momentum")]
     for row, (num, title, strap, slug) in enumerate(names):
         y = header + row * row_height
@@ -308,7 +308,7 @@ def contact_sheet():
         notes_x = margin + 1168
         notes_y = y + 105
         notes = {
-            "01": ["MediaJel as the operating", "layer behind the agency.", "", "Systems thinking", "Managed media engine", "Technical confidence"],
+            "01": ["Attention Signals as the operating", "layer behind the agency.", "", "Systems thinking", "Managed media engine", "Technical confidence"],
             "02": ["A guided route through", "regulatory complexity.", "", "Compliance first", "Distinctive editorial style", "Calm, assured expertise"],
             "03": ["Two teams creating", "shared agency growth.", "", "Warm and approachable", "Premium dimensional style", "Bright page contrast"],
         }[num]

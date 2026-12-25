@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
-    <title id="title">02 clear path compliance</title><desc id="desc">Concept artwork for the MediaJel channel partner landing page.</desc>
+    <title id="title">02 clear path compliance</title><desc id="desc">Concept artwork for the Attention Signals channel partner landing page.</desc>
     <defs>
 <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#020b0c" flood-opacity=".38"/></filter>
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>

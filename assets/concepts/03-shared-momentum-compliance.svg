@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
-    <title id="title">03 shared momentum compliance</title><desc id="desc">Concept artwork for the MediaJel channel partner landing page.</desc>
+    <title id="title">03 shared momentum compliance</title><desc id="desc">Concept artwork for the Attention Signals channel partner landing page.</desc>
     <defs>
 <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#31245c" flood-opacity=".2"/></filter>
 <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="32"/></filter>
