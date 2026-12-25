@@ -1,8 +1,8 @@
-# Attention Signals for Channel Partners
+# Attention Signals for Agencies
 
 ![Attention Signals white-label programmatic advertising for regulated businesses](assets/social-preview.png)
 
-A landing page for channel partners serving regulated businesses with a white-label platform, compliance-aware managed display through the Attention Signals DSP, and included view-through attribution. The page also clarifies the customer-facing capabilities that distinguish channel partners from referral partners and routes agencies interested in referrals to Attention Signals.
+Attention Signals for Agencies is a landing page for channel partners serving regulated businesses. It presents a white-label platform, compliance-aware managed display through the Attention Signals DSP, and included view-through attribution. The page also clarifies the customer-facing capabilities that distinguish channel partners from referral partners and routes agencies interested in referrals to Attention Signals.
 
 **[Visit the live site](https://attentionsignals.github.io/channel-partner-landing/)**
 
